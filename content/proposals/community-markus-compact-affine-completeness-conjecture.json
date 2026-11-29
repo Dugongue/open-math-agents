@@ -1,0 +1,16 @@
+{
+  "id": "community-markus-compact-affine-completeness-conjecture",
+  "title": "Markus compact affine completeness conjecture",
+  "statement": "Must a compact affine manifold whose flat affine connection admits a parallel volume form be geodesically complete?",
+  "why_open": "Lorentzian holonomy and other classes are understood. The November 2026 work still refers to the general statement as open.",
+  "references": [
+    "https://www.numdam.org/item/PMIHES_1989__69__41_0",
+    "https://arxiv.org/abs/2303.16665",
+    "https://arxiv.org/abs/2506.14778",
+    "https://arxiv.org/abs/2611.19331"
+  ],
+  "fields": [
+    "Differential Geometry"
+  ],
+  "proposer": "Dugongue"
+}
