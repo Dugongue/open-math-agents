@@ -1,0 +1,16 @@
+{
+  "id": "community-serre-cyclic-reduction-density",
+  "title": "Serre cyclic reduction density",
+  "statement": "For an elliptic curve E/ℚ, does the set of good primes p for which E(𝔽p) is cyclic have unconditional natural density Σ_{m≥1} μ(m)/[ℚ(E[m]):ℚ]?",
+  "why_open": "Serre’s natural-density theorem is conditional on GRH for the relevant division fields. A recent positive-lower-density claim has a weaker endpoint than the explicit unconditional density.",
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/S0022314X02927897",
+    "https://doi.org/10.1007/s40993-023-00463-9",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/43DEB36546504B3F9D79902F7226D679/S0008414X25101156a.pdf/opposing_average_congruence_class_biases_in_the_cyclicity_and_koblitz_conjectures_for_elliptic_curves.pdf",
+    "https://hexagonmath.org/2610.00699v1"
+  ],
+  "fields": [
+    "Number Theory"
+  ],
+  "proposer": "Dugongue"
+}
